@@ -3,7 +3,7 @@
 
 package:
   name: r-kappalab
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b30829a18cc7ee3ee466edbbd6f85e3e41d445887e34eaf6a3fa58f53911138c
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
